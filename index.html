@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Andy Wang</title>
+<meta name="description" content="Andy Wang is a mathematics educator in Guangzhou interested in AI, mathematics education and learning analytics.">
+<script>
+const profile={name:"Andy Wang",desktopKoi:7,mobileKoi:3}
+const root=document.documentElement, phone=()=>innerWidth<1024, reduce=matchMedia('(prefers-reduced-motion: reduce)').matches
+function theme(t){root.className=t==='dark'?'dark':'light';root.style.colorScheme=root.className}
+let mode=new URLSearchParams(location.search).get('theme')
+try{mode ||=localStorage.theme}catch{}
+theme(mode);root.classList.add('anim')
+</script>
+<link rel="preload" href="assets/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/geist-mono.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/andy.webp" as="image">
+<link rel="stylesheet" href="assets/style.css">
+<script defer src="assets/app.js"></script>
+</head><body><header></header><main></main></body></html>
